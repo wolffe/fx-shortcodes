@@ -29,24 +29,8 @@ function fx_google_map_is_allowed_embed_url( string $url ): bool {
     }
 
     $host = strtolower( (string) wp_parse_url( $url, PHP_URL_HOST ) );
-    if ( '' === $host ) {
-        return false;
-    }
-
-    /*
-     * google.com / google.co.jp / maps.google.example, etc.
-     */
-    $no_www_raw = preg_replace( '#^www\.#', '', $host );
-    $no_www     = is_string( $no_www_raw ) ? $no_www_raw : $host;
-
-    $google_prefix_len = strlen( 'google.' );
-    $looks_like_google = strlen( $no_www ) >= $google_prefix_len
-        && 0 === strncmp( $no_www, 'google.', $google_prefix_len );
-
-    $looks_like_google = $looks_like_google
-        || ( false !== strpos( $host, '.google.' ) );
-
-    if ( ! $looks_like_google ) {
+    // google.com, google.ie, google.co.uk, google.com.au and their subdomains
+    if ( ! preg_match( '/(^|\.)google\.(com|cat|[a-z]{2}|com?\.[a-z]{2})$/', $host ) ) {
         return false;
     }
 
