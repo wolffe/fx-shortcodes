@@ -6,7 +6,7 @@ Requires at least: 2.5
 Requires PHP: 8.0
 Requires CP: 2.5
 Tested up to: 2.7.3
-Stable tag: 1.0.6
+Stable tag: 1.0.7
 License: GNU General Public License v3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
 
@@ -70,6 +70,7 @@ It works on WordPress too — the codebase has no ClassicPress-only dependencies
 
 == Changelog ==
 
+= 1.0.7 =
 = 1.0.6 =
 * Confirm compatibility with ClassicPress 2.7.3.
 
