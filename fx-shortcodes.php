@@ -91,7 +91,6 @@ function fx_shortcodes_enqueue(): void {
  */
 add_filter( 'the_content', 'fx_shortcodes_parse', 8 );
 add_filter( 'widget_text', 'fx_shortcodes_parse', 8 );
-add_filter( 'comment_text', 'fx_shortcodes_parse', 8 );
 
 add_filter( 'plugin_action_links_' . plugin_basename( __FILE__ ), 'fx_shortcodes_action_links' );
 function fx_shortcodes_action_links( array $links ): array {

@@ -71,6 +71,7 @@ It works on WordPress too — the codebase has no ClassicPress-only dependencies
 == Changelog ==
 
 = 1.0.7 =
+* Security: visitors can no longer use `[element]` in comments
 = 1.0.6 =
 * Confirm compatibility with ClassicPress 2.7.3.
 
