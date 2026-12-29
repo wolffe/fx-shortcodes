@@ -280,8 +280,9 @@ function fx_render_element( array $atts, string $content ): string {
  * ------------------------------------------------------------------------- */
 
 function fx_class_list( array $classes ): string {
-    $classes = array_filter( array_map( 'trim', $classes ) );
-    $classes = array_map( 'sanitize_html_class', $classes );
+    // One entry can hold several space-separated classes
+    $classes = preg_split( '/\s+/', implode( ' ', $classes ) );
+    $classes = array_filter( array_map( 'sanitize_html_class', $classes ) );
     return implode( ' ', array_unique( $classes ) );
 }
 

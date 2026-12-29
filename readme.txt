@@ -73,6 +73,8 @@ It works on WordPress too — the codebase has no ClassicPress-only dependencies
 = 1.0.7 =
 * Security: visitors can no longer use `[element]` in comments
 * Security: `[fx_google_map]` only accepts Google's own domains
+* Fixed: several classes in `class="one two"` are kept as separate classes
+
 = 1.0.6 =
 * Confirm compatibility with ClassicPress 2.7.3.
 
